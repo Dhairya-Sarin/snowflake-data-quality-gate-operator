@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airflow-provider-s3-snowflake-quality"
+version = "0.1.0"
+description = "Apache Airflow provider that loads S3 data into Snowflake with built-in data quality checks."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+keywords = [
+    "airflow",
+    "provider",
+    "snowflake",
+    "s3",
+    "data-quality",
+    "etl",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Framework :: Apache Airflow",
+    "Framework :: Apache Airflow :: Provider",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+]
+dependencies = [
+    "apache-airflow>=2.7.0",
+    "apache-airflow-providers-snowflake>=5.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourname/airflow-provider-s3-snowflake-quality"
+Repository = "https://github.com/yourname/airflow-provider-s3-snowflake-quality"
+Issues = "https://github.com/yourname/airflow-provider-s3-snowflake-quality/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "pytest-mock>=3.10",
+    "ruff>=0.3.0",
+    "mypy>=1.8",
+]
+
+[project.entry-points."apache_airflow_provider"]
+provider_info = "airflow_s3_snowflake_quality.provider_info:get_provider_info"
+
+[tool.setuptools.packages.find]
+include = ["airflow_s3_snowflake_quality*"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short -q"
