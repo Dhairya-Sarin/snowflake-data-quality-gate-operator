@@ -3,20 +3,22 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "airflow-provider-s3-snowflake-quality"
-version = "0.1.0"
-description = "Apache Airflow provider that loads S3 data into Snowflake with built-in data quality checks."
+name = "snowflake-data-quality-gate-operator"
+version = "0.1.1"
+description = "Apache Airflow operator that loads data into Snowflake with built-in data quality checks. Supports S3, GCS, and Azure."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Dhairya Sarin", email = "dhairya.1.sarin@gmail.com" }]
 keywords = [
     "airflow",
     "provider",
     "snowflake",
-    "s3",
     "data-quality",
     "etl",
+    "s3",
+    "gcs",
+    "azure",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -38,9 +40,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourname/airflow-provider-s3-snowflake-quality"
-Repository = "https://github.com/yourname/airflow-provider-s3-snowflake-quality"
-Issues = "https://github.com/yourname/airflow-provider-s3-snowflake-quality/issues"
+Homepage = "https://github.com/Dhairya-Sarin/snowflake-data-quality-gate-operator"
+Repository = "https://github.com/Dhairya-Sarin/snowflake-data-quality-gate-operator"
+Issues = "https://github.com/Dhairya-Sarin/snowflake-data-quality-gate-operator/issues"
 
 [project.optional-dependencies]
 dev = [
