@@ -9,7 +9,7 @@ Most cloud-to-Snowflake pipelines blindly `COPY INTO` production. When bad data 
 ## Installation
 
 ```bash
-pip install airflow-provider-s3-snowflake-quality
+pip install snowflake-data-quality-gate-operator
 ```
 
 ## Quick start
